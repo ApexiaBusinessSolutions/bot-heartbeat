@@ -21,7 +21,7 @@ Design rules, in priority order:
    anywhere in this file, and none is ever read from your bot.
 
 Python 3.11+, standard library only, no dependencies.
-MIT licensed. https://github.com/apexia/bot-heartbeat
+MIT licensed. https://github.com/ApexiaBusinessSolutions/bot-heartbeat
 """
 
 import json
@@ -31,7 +31,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = ["Heartbeat", "post", "spool"]
 
 DEFAULT_TIMEOUT = 2.0
